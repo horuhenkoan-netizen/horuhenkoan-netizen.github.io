@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examus — кейс</title>
+<meta name="description" content="Анастасия Стрелец — арт-директор и дизайнер. Портфолио.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F5F2}
+a{color:#111}a:hover{color:#3D5AFE}
+@keyframes dcUp{from{opacity:0;transform:translateY(28px)}}
+@keyframes dcPop{from{opacity:0;transform:translateY(14px) scale(.94)}}
+@keyframes dcPulse{0%,100%{box-shadow:0 0 0 0 rgba(61,90,254,.45)}50%{box-shadow:0 0 0 10px rgba(61,90,254,0)}}
+.a-hero{animation:dcUp .9s cubic-bezier(.2,.7,.2,1) both}
+.a-hero2{animation:dcUp .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.a-rise{animation:dcUp .8s cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 55%}
+.a-bubble{animation:dcPop .6s cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 5% entry 60%}
+.a-card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.a-card:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(17,17,17,.10)}
+.a-pulse{animation:dcPulse 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.a-hero,.a-hero2,.a-rise,.a-bubble,.a-pulse{animation:none}.a-card{transition:none}.a-card:hover{transform:none}}
+@keyframes dcScroll{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(-94.1%)}}
+.a-scroll{animation:dcScroll 40s ease-in-out infinite alternate}
+.a-scroll:hover{animation-play-state:paused}.a-scroll2{animation:dcScroll2 45s ease-in-out infinite alternate}.a-scroll2:hover{animation-play-state:paused}@keyframes dcScroll2{0%,4%{transform:translateY(0)}96%,100%{transform:translateY(-89.7%)}}
+@media (prefers-reduced-motion: reduce){.a-scroll{animation:none}.a-scroll2{animation:none}}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #F5F5F2; font-family: 'Onest', system-ui, sans-serif; color: #111; box-sizing: border-box; padding: 40px 24px 96px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 64px">
+<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E2E3E6; font-size: 15px; font-weight: 500; text-decoration: none"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"></path></svg>Все проекты</a>
+<span style="font-size: 15px; color: #5F6368">Анастасия Стрелец</span>
+</nav>
+<header style="display: flex; flex-direction: column; gap: 16px">
+<a href="examus.html" style="align-self: flex-start; font-size: 15px; color: #5F6368; text-decoration: none">← Examus, часть 1</a>
+<h1 style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; font-weight: 700; letter-spacing: -0.02em">Examus: лендинги, кейсы вузов, презентации и&nbsp;мерч</h1>
+</header>
+<section class="a-rise" style="display: flex; flex-direction: column; gap: 24px"><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 24px; background: linear-gradient(135deg, #FF5A1F 0%, #FF2D20 45%, #FFB31A 100%); display: flex; align-items: center; justify-content: center; padding: 40px 0; box-sizing: border-box; overflow: hidden"><img src="img/18319b4577f9e880554c38efaa722f22.jpg" alt="Форма заявки на внедрение Examus" style="height: 100%; width: auto; border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.25); display: block"></div><figcaption style="font-size: 14px; color: #5F6368">Форма заявки на&nbsp;внедрение</figcaption></figure><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 16px"><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/a6af6a69baf6f87fb933556769ce4f83.jpg" alt="Кейс-страница ВлГУ на сайте Examus" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 24px; display: block; border: 1px solid #E2E3E6"><figcaption style="font-size: 14px; color: #5F6368">Кейс-страница вуза: ВлГУ</figcaption></figure><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/368529771b9b14c9b0f9e978b24a6f56.jpg" alt="Кейс-страница ЧГМА на сайте Examus" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 24px; display: block; border: 1px solid #E2E3E6"><figcaption style="font-size: 14px; color: #5F6368">Кейс-страница вуза: ЧГМА</figcaption></figure></div><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="border-radius: 24px; background: #ECEAE4; padding: 40px 32px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; align-items: start"><div class="a-card" style="border-radius: 26px; border: 6px solid #111; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(17,17,17,.14)"><img src="img/eb2f03a2933c724ccd3c31423f59fa8c.jpg" alt="Мобильная версия Examus: Первый экран" style="display: block; width: 100%; aspect-ratio: 532 / 1150; object-fit: cover; object-position: top"></div><div class="a-card" style="border-radius: 26px; border: 6px solid #111; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(17,17,17,.14)"><img src="img/05f835bf67fc6cf33fe870050adc26cb.jpg" alt="Мобильная версия Examus: Преимущества" style="display: block; width: 100%; aspect-ratio: 532 / 1150; object-fit: cover; object-position: top"></div><div class="a-card" style="border-radius: 26px; border: 6px solid #111; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(17,17,17,.14)"><img src="img/af9c88f26bf497ec0784ddecc0050503.jpg" alt="Мобильная версия Examus: Как это работает" style="display: block; width: 100%; aspect-ratio: 532 / 1150; object-fit: cover; object-position: top"></div><div class="a-card" style="border-radius: 26px; border: 6px solid #111; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(17,17,17,.14)"><img src="img/843272e9f8531e4eaa9787538a41af2e.jpg" alt="Мобильная версия Examus: Экзамус в цифрах" style="display: block; width: 100%; aspect-ratio: 532 / 1150; object-fit: cover; object-position: top"></div><div class="a-card" style="border-radius: 26px; border: 6px solid #111; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(17,17,17,.14)"><img src="img/0ee46bc4ad92a416286e8279a2e7fff1.jpg" alt="Мобильная версия Examus: Форма заявки на пилот" style="display: block; width: 100%; aspect-ratio: 532 / 1150; object-fit: cover; object-position: top"></div></div><figcaption style="font-size: 14px; color: #5F6368">Мобильная версия: страница «Экзамус и&nbsp;Astra Linux»</figcaption></figure><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="border-radius: 20px; overflow: hidden; background: #FFFFFF; box-shadow: 0 24px 60px rgba(17,17,17,.12); border: 1px solid #E2E3E6">
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: #F1F2F5; border-bottom: 1px solid #E2E3E6">
+<span aria-hidden="true" style="display: flex; gap: 6px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #FF5F57"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #28C840"></span></span>
+<span style="flex: 1; text-align: center; font-size: 13px; color: #5F6368; background: #FFFFFF; border-radius: 8px; padding: 6px 12px">ru.examus.net/pilot-proktoringa</span>
+</div>
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden">
+<img class="a-scroll2" src="img/fec6dce364d45a1990a62c3329197688.jpg" alt="Лендинг «Пилот прокторинга» целиком: калькулятор экономии, настройки, верификация, интеграции, этапы пилота" style="display: block; width: 100%; height: auto">
+</div>
+</div>
+<figcaption style="font-size: 14px; color: #5F6368">Лендинг «Пилот прокторинга»: калькулятор экономии, настройка экзамена, верификация через&nbsp;ЕБС и&nbsp;этапы пилота</figcaption></figure><figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="img/ddb2c826b87a7d667cc0fb25f28ac101.jpg" alt="Слайд «О компании» из презентации Examus" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; border: 1px solid #E2E3E6">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 12px"><img src="img/d297166bf7082032cb8bbc6ed4e5ff83.jpg" alt="Слайд «Принцип работы прокторинга»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; border: 1px solid #E2E3E6"><img src="img/d9c73efd6dd84cdb8ab3b46d345f52b0.jpg" alt="Слайд «Схема работы технологии прокторинга и ГИС ЕБС»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; border: 1px solid #E2E3E6"></div>
+<figcaption style="font-size: 14px; color: #5F6368">Презентации Examus: типовые слайды из&nbsp;базы элементов компании</figcaption></figure>
+<figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px"><img src="img/83bdf06969e35ebcb0d220ac9b649ba2.jpg" alt="Мерч «Ребус-слоган»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"><img src="img/633efd44610c8f9e67aeac854a655fc3.jpg" alt="Мерч «Филворд»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"><img src="img/c5359cbfa0d7238b61a983540c0f2953.jpg" alt="Мерч «Теги доверия»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"></div>
+<figcaption style="font-size: 14px; color: #5F6368">Мерч: три концепции айдентики для&nbsp;шоперов. «Ребус-слоган», «Филворд» и&nbsp;«Теги доверия»</figcaption></figure>
+<figure class="a-rise" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px"><img src="img/b1c53e0d3db5b914c73508f4d8d3c0bd.jpg" alt="Варианты новогодних открыток" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"><img src="img/3bb0428e6b965d0d5a4216121c1f0f20.jpg" alt="Открытка «Праздничные конфеты»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"><img src="img/3ea52ce92c58a8f473d933a07b475cb4.jpg" alt="Открытка «Навстречу новому»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"><img src="img/591cdeda771a884b743f2d53ae913cb8.jpg" alt="Открытка «Вместе создаём праздник»" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block"></div>
+<figcaption style="font-size: 14px; color: #5F6368">Новогодние открытки для&nbsp;партнёров и&nbsp;клиентов: три визуальные концепции, лицевая и&nbsp;оборотная стороны</figcaption></figure></section>
+</div>
+</div>
+</body>
+</html>
